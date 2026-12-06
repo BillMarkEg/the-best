@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-17T00:00:00.000Z",
+  "updatedAt": "2026-12-06T21:03:06.291Z",
   "winners": [
     {
       "id": "lord-kashiwa-reysol",
@@ -34,6 +34,29 @@
       "cover": "assets/img/news/lm-suzhou-bale.jpg",
       "coverCredit": "Gareth Bale playing for Wales, 2015 · Jon Candy, CC BY-SA 2.0",
       "coverCreditUrl": "https://commons.wikimedia.org/wiki/File:Gareth_Bale_WAL_2015.jpg"
+    },
+    {
+      "id": "lord-bvb-mxcbvwfo",
+      "championshipId": "looking-for-emadeldin-to-join-us-mwsj98qd",
+      "player": "Lord",
+      "team": "BVB",
+      "event": "Looking for EmadEldin to join us",
+      "date": "2026-12-06",
+      "runnerUp": "Moo",
+      "score": "2-0",
+      "star": "Luis Suarez",
+      "competitors": "all",
+      "headline": "",
+      "story": "",
+      "coverCredit": "",
+      "teamAr": "",
+      "eventAr": "بطولة البحث عن عمداني",
+      "starAr": "",
+      "headlineAr": "",
+      "storyAr": "",
+      "winImage": "assets/img/news/lord-bvb-mxcbvwfo-win-mxcbvwfo.jpg",
+      "cover": "assets/img/news/lord-bvb-mxcbvwfo-cover-mxcbvwfo.jpg",
+      "coverCreditUrl": ""
     }
   ]
 }

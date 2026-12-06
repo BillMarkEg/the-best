@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-23T00:34:02.323Z",
+  "updatedAt": "2026-12-06T21:03:06.291Z",
   "championships": [
     {
       "id": "looking-for-emadeldin-to-join-us-mwsj98qd",
@@ -10,7 +10,8 @@
       "maxPlayers": 3,
       "details": "هل يظهر عمداني في سجل الأبطال",
       "detailsAr": "Is it possible for Omdany to be featured on the champions list",
-      "createdAt": "2026-11-23T00:34:02.749Z"
+      "createdAt": "2026-11-23T00:34:02.749Z",
+      "winnerId": "lord-bvb-mxcbvwfo"
     }
   ]
 }
