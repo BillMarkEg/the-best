@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T21:03:06.291Z",
+  "updatedAt": "2026-12-07T03:58:00.617Z",
   "championships": [
     {
       "id": "looking-for-emadeldin-to-join-us-mwsj98qd",
@@ -12,6 +12,17 @@
       "detailsAr": "Is it possible for Omdany to be featured on the champions list",
       "createdAt": "2026-11-23T00:34:02.749Z",
       "winnerId": "lord-bvb-mxcbvwfo"
+    },
+    {
+      "id": "the-second-call-mxcqph5v",
+      "name": "The second call",
+      "nameAr": "المحاولة الثانية",
+      "startsAt": "2026-12-06T21:57:00.000Z",
+      "remindBefore": 30,
+      "maxPlayers": null,
+      "details": "",
+      "detailsAr": "",
+      "createdAt": "2026-12-07T03:58:01.065Z"
     }
   ]
 }
