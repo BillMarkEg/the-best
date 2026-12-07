@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T03:58:00.617Z",
+  "updatedAt": "2026-12-07T04:02:34.868Z",
   "championships": [
     {
       "id": "looking-for-emadeldin-to-join-us-mwsj98qd",
@@ -22,7 +22,8 @@
       "maxPlayers": null,
       "details": "",
       "detailsAr": "",
-      "createdAt": "2026-12-07T03:58:01.065Z"
+      "createdAt": "2026-12-07T03:58:01.065Z",
+      "winnerId": "moo-madrid-mxcqvcrh"
     }
   ]
 }

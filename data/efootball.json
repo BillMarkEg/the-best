@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T21:03:06.291Z",
+  "updatedAt": "2026-12-07T04:02:34.868Z",
   "winners": [
     {
       "id": "lord-kashiwa-reysol",
@@ -56,6 +56,29 @@
       "storyAr": "",
       "winImage": "assets/img/news/lord-bvb-mxcbvwfo-win-mxcbvwfo.jpg",
       "cover": "assets/img/news/lord-bvb-mxcbvwfo-cover-mxcbvwfo.jpg",
+      "coverCreditUrl": ""
+    },
+    {
+      "id": "moo-madrid-mxcqvcrh",
+      "championshipId": "the-second-call-mxcqph5v",
+      "player": "Moo",
+      "team": "Madrid",
+      "event": "The second call",
+      "date": "2026-12-06",
+      "runnerUp": "Legend Master",
+      "score": "2-0",
+      "star": "Aubameyang",
+      "competitors": "all",
+      "headline": "For the first time in eFootball, 3omdany did it.",
+      "story": "",
+      "coverCredit": "",
+      "teamAr": "ريال مدريد",
+      "eventAr": "المحاولة الثانية",
+      "starAr": "أوبامايانج",
+      "headlineAr": "المرة الأولى لعمداني في eFootball",
+      "storyAr": "",
+      "winImage": "assets/img/news/moo-madrid-mxcqvcrh-win-mxcqvcrh.jpg",
+      "cover": "assets/img/news/moo-madrid-mxcqvcrh-cover-mxcqvcrh.jpg",
       "coverCreditUrl": ""
     }
   ]
