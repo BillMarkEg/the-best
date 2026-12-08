@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T04:02:34.868Z",
+  "updatedAt": "2026-12-08T20:11:02.324Z",
   "championships": [
     {
       "id": "looking-for-emadeldin-to-join-us-mwsj98qd",
@@ -24,6 +24,17 @@
       "detailsAr": "",
       "createdAt": "2026-12-07T03:58:01.065Z",
       "winnerId": "moo-madrid-mxcqvcrh"
+    },
+    {
+      "id": "winter-2026-mxf4wnf7",
+      "name": "Winter 2026",
+      "nameAr": "شتاء 2026",
+      "startsAt": "2026-12-08T20:15:00.000Z",
+      "remindBefore": 30,
+      "maxPlayers": null,
+      "details": "",
+      "detailsAr": "",
+      "createdAt": "2026-12-08T20:11:02.813Z"
     }
   ]
 }
