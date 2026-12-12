@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T04:02:34.868Z",
+  "updatedAt": "2026-12-12T07:45:46.281Z",
   "winners": [
     {
       "id": "lord-kashiwa-reysol",
@@ -79,6 +79,29 @@
       "storyAr": "",
       "winImage": "assets/img/news/moo-madrid-mxcqvcrh-win-mxcqvcrh.jpg",
       "cover": "assets/img/news/moo-madrid-mxcqvcrh-cover-mxcqvcrh.jpg",
+      "coverCreditUrl": ""
+    },
+    {
+      "id": "lord-bvb-mxk41mzw",
+      "championshipId": "winter-2026-mxf4wnf7",
+      "player": "Lord",
+      "team": "BVB",
+      "event": "Winter 2026",
+      "date": "2026-12-08",
+      "runnerUp": "Moo",
+      "score": "3-2",
+      "star": "Suarez",
+      "competitors": "",
+      "headline": "",
+      "story": "",
+      "coverCredit": "",
+      "teamAr": "",
+      "eventAr": "شتاء 2026",
+      "starAr": "",
+      "headlineAr": "",
+      "storyAr": "",
+      "winImage": "",
+      "cover": "",
       "coverCreditUrl": ""
     }
   ]
