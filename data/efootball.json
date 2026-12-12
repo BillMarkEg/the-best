@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T07:47:43.415Z",
+  "updatedAt": "2026-12-12T21:44:32.116Z",
   "winners": [
     {
       "id": "lord-kashiwa-reysol",
@@ -120,6 +120,29 @@
       "coverCredit": "",
       "teamAr": "",
       "eventAr": "لأ مجال للعودة",
+      "starAr": "",
+      "headlineAr": "",
+      "storyAr": "",
+      "winImage": "",
+      "cover": "",
+      "coverCreditUrl": ""
+    },
+    {
+      "id": "moo-item-mxky0ao5",
+      "championshipId": "winter-2026-mxk46mqi",
+      "player": "Moo",
+      "team": "ريال مدريد",
+      "event": "Winter 2026",
+      "date": "2026-12-12",
+      "runnerUp": "",
+      "score": "",
+      "star": "Nagatomo",
+      "competitors": "all",
+      "headline": "",
+      "story": "",
+      "coverCredit": "",
+      "teamAr": "",
+      "eventAr": "شتاء 27",
       "starAr": "",
       "headlineAr": "",
       "storyAr": "",
