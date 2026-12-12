@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T07:45:46.281Z",
+  "updatedAt": "2026-12-12T07:47:43.415Z",
   "winners": [
     {
       "id": "lord-kashiwa-reysol",
@@ -97,6 +97,29 @@
       "coverCredit": "",
       "teamAr": "",
       "eventAr": "شتاء 2026",
+      "starAr": "",
+      "headlineAr": "",
+      "storyAr": "",
+      "winImage": "",
+      "cover": "",
+      "coverCreditUrl": ""
+    },
+    {
+      "id": "legend-master-bayer-leverkusen-mxk445d1",
+      "championshipId": "no-way-home-mxk42fqo",
+      "player": "Legend Master",
+      "team": "bayer leverkusen",
+      "event": "No Way Home",
+      "date": "2026-12-08",
+      "runnerUp": "Moo",
+      "score": "2-1",
+      "star": "George Best",
+      "competitors": "all",
+      "headline": "",
+      "story": "",
+      "coverCredit": "",
+      "teamAr": "",
+      "eventAr": "لأ مجال للعودة",
       "starAr": "",
       "headlineAr": "",
       "storyAr": "",

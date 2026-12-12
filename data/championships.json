@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T07:46:23.555Z",
+  "updatedAt": "2026-12-12T07:47:43.415Z",
   "championships": [
     {
       "id": "looking-for-emadeldin-to-join-us-mwsj98qd",
@@ -46,7 +46,8 @@
       "maxPlayers": null,
       "details": "",
       "detailsAr": "",
-      "createdAt": "2026-12-12T07:46:24.045Z"
+      "createdAt": "2026-12-12T07:46:24.045Z",
+      "winnerId": "legend-master-bayer-leverkusen-mxk445d1"
     }
   ]
 }
