@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T07:47:43.415Z",
+  "updatedAt": "2026-12-12T07:49:39.271Z",
   "championships": [
     {
       "id": "looking-for-emadeldin-to-join-us-mwsj98qd",
@@ -48,6 +48,17 @@
       "detailsAr": "",
       "createdAt": "2026-12-12T07:46:24.045Z",
       "winnerId": "legend-master-bayer-leverkusen-mxk445d1"
+    },
+    {
+      "id": "winter-2026-mxk46mqi",
+      "name": "Winter 2026",
+      "nameAr": "شتاء 27",
+      "startsAt": "2026-12-12T20:55:00.000Z",
+      "remindBefore": 30,
+      "maxPlayers": null,
+      "details": "",
+      "detailsAr": "",
+      "createdAt": "2026-12-12T07:49:39.715Z"
     }
   ]
 }
