@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T07:45:46.281Z",
+  "updatedAt": "2026-12-12T07:46:23.555Z",
   "championships": [
     {
       "id": "looking-for-emadeldin-to-join-us-mwsj98qd",
@@ -36,6 +36,17 @@
       "detailsAr": "",
       "createdAt": "2026-12-08T20:11:02.813Z",
       "winnerId": "lord-bvb-mxk41mzw"
+    },
+    {
+      "id": "no-way-home-mxk42fqo",
+      "name": "No Way Home",
+      "nameAr": "لأ مجال للعودة",
+      "startsAt": "2026-12-08T21:46:00.000Z",
+      "remindBefore": 30,
+      "maxPlayers": null,
+      "details": "",
+      "detailsAr": "",
+      "createdAt": "2026-12-12T07:46:24.045Z"
     }
   ]
 }
