@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T21:44:32.116Z",
+  "updatedAt": "2026-12-12T22:27:17.872Z",
   "championships": [
     {
       "id": "looking-for-emadeldin-to-join-us-mwsj98qd",
@@ -60,6 +60,17 @@
       "detailsAr": "",
       "createdAt": "2026-12-12T07:49:39.715Z",
       "winnerId": "moo-item-mxky0ao5"
+    },
+    {
+      "id": "winter-dec-26-mxkzjahx",
+      "name": "Winter Dec 26",
+      "nameAr": "شتاء 26",
+      "startsAt": "2026-12-12T22:27:00.000Z",
+      "remindBefore": 30,
+      "maxPlayers": null,
+      "details": "",
+      "detailsAr": "",
+      "createdAt": "2026-12-12T22:27:18.309Z"
     }
   ]
 }
