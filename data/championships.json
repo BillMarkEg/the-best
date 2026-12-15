@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T22:27:52.254Z",
+  "updatedAt": "2026-12-15T09:05:50.766Z",
   "championships": [
     {
       "id": "looking-for-emadeldin-to-join-us-mwsj98qd",
@@ -72,6 +72,17 @@
       "detailsAr": "",
       "createdAt": "2026-12-12T22:27:18.309Z",
       "winnerId": "moo-item-mxkzk10y"
+    },
+    {
+      "id": "it-s-freezing-outside-mxoh865h",
+      "name": "It's freezing outside",
+      "nameAr": "الدنيا تلج",
+      "startsAt": "2026-12-15T21:00:00.000Z",
+      "remindBefore": 30,
+      "maxPlayers": null,
+      "details": "",
+      "detailsAr": "",
+      "createdAt": "2026-12-15T09:05:51.212Z"
     }
   ]
 }
