@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T22:27:52.254Z",
+  "updatedAt": "2026-12-16T00:37:28.671Z",
   "winners": [
     {
       "id": "lord-kashiwa-reysol",
@@ -166,6 +166,29 @@
       "coverCredit": "",
       "teamAr": "",
       "eventAr": "شتاء 26",
+      "starAr": "",
+      "headlineAr": "",
+      "storyAr": "",
+      "winImage": "",
+      "cover": "",
+      "coverCreditUrl": ""
+    },
+    {
+      "id": "moo-item-mxpei992",
+      "championshipId": "it-s-freezing-outside-mxoh865h",
+      "player": "Moo",
+      "team": "ريال مدريد",
+      "event": "It's freezing outside",
+      "date": "2026-12-15",
+      "runnerUp": "Legend Master",
+      "score": "2-1",
+      "star": "Danny Welbeck",
+      "competitors": "all",
+      "headline": "",
+      "story": "",
+      "coverCredit": "",
+      "teamAr": "",
+      "eventAr": "الدنيا تلج",
       "starAr": "",
       "headlineAr": "",
       "storyAr": "",
