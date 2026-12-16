@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T00:37:28.671Z",
+  "updatedAt": "2026-12-16T00:39:45.660Z",
   "winners": [
     {
       "id": "lord-kashiwa-reysol",
@@ -194,6 +194,29 @@
       "storyAr": "",
       "winImage": "",
       "cover": "",
+      "coverCreditUrl": ""
+    },
+    {
+      "id": "lord-bvb-mxpel6vb",
+      "championshipId": "its-cold-outside-2-mxpej5mu",
+      "player": "Lord",
+      "team": "BVB",
+      "event": "Its cold outside 2",
+      "date": "2026-12-15",
+      "runnerUp": "Moo",
+      "score": "4-0",
+      "star": "Lamine Yamal",
+      "competitors": "all",
+      "headline": "",
+      "story": "",
+      "coverCredit": "",
+      "teamAr": "",
+      "eventAr": "الدنيا تلج 2",
+      "starAr": "",
+      "headlineAr": "",
+      "storyAr": "",
+      "winImage": "assets/img/news/lord-bvb-mxpel6vb-win-mxpel6vb.jpg",
+      "cover": "assets/img/news/lord-bvb-mxpel6vb-cover-mxpel6vb.jpg",
       "coverCreditUrl": ""
     }
   ]

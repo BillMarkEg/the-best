@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T00:38:10.648Z",
+  "updatedAt": "2026-12-16T00:39:45.660Z",
   "championships": [
     {
       "id": "looking-for-emadeldin-to-join-us-mwsj98qd",
@@ -94,7 +94,8 @@
       "maxPlayers": null,
       "details": "",
       "detailsAr": "",
-      "createdAt": "2026-12-16T00:38:11.138Z"
+      "createdAt": "2026-12-16T00:38:11.138Z",
+      "winnerId": "lord-bvb-mxpel6vb"
     }
   ]
 }
