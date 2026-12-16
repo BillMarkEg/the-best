@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T00:37:28.671Z",
+  "updatedAt": "2026-12-16T00:38:10.648Z",
   "championships": [
     {
       "id": "looking-for-emadeldin-to-join-us-mwsj98qd",
@@ -84,6 +84,17 @@
       "detailsAr": "",
       "createdAt": "2026-12-15T09:05:51.212Z",
       "winnerId": "moo-item-mxpei992"
+    },
+    {
+      "id": "its-cold-outside-2-mxpej5mu",
+      "name": "Its cold outside 2",
+      "nameAr": "الدنيا تلج 2",
+      "startsAt": "2026-12-15T21:44:00.000Z",
+      "remindBefore": 30,
+      "maxPlayers": null,
+      "details": "",
+      "detailsAr": "",
+      "createdAt": "2026-12-16T00:38:11.138Z"
     }
   ]
 }
