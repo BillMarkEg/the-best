@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T00:39:45.660Z",
+  "updatedAt": "2026-12-19T21:24:33.274Z",
   "championships": [
     {
       "id": "looking-for-emadeldin-to-join-us-mwsj98qd",
@@ -96,6 +96,17 @@
       "detailsAr": "",
       "createdAt": "2026-12-16T00:38:11.138Z",
       "winnerId": "lord-bvb-mxpel6vb"
+    },
+    {
+      "id": "omar-made-it-to-div-2-mxuxdka2",
+      "name": "Omar made it to div 2",
+      "nameAr": "عمر وصل div 2",
+      "startsAt": "2026-12-19T21:24:00.000Z",
+      "remindBefore": 15,
+      "maxPlayers": null,
+      "details": "",
+      "detailsAr": "",
+      "createdAt": "2026-12-19T21:24:33.722Z"
     }
   ]
 }
