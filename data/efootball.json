@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T00:39:45.660Z",
+  "updatedAt": "2026-12-20T09:07:26.604Z",
   "winners": [
     {
       "id": "lord-kashiwa-reysol",
@@ -217,6 +217,29 @@
       "storyAr": "",
       "winImage": "assets/img/news/lord-bvb-mxpel6vb-win-mxpel6vb.jpg",
       "cover": "assets/img/news/lord-bvb-mxpel6vb-cover-mxpel6vb.jpg",
+      "coverCreditUrl": ""
+    },
+    {
+      "id": "moo-item-mxvmhhbo",
+      "championshipId": "omar-made-it-to-div-2-mxuxdka2",
+      "player": "Moo",
+      "team": "ريال مدريد",
+      "event": "Omar made it to div 2",
+      "date": "2026-12-19",
+      "runnerUp": "Legend Master",
+      "score": "2-1",
+      "star": "Luis Suarez",
+      "competitors": "all",
+      "headline": "The same 3omdany each time, made it to the Top of the league",
+      "story": "",
+      "coverCredit": "",
+      "teamAr": "",
+      "eventAr": "عمر وصل div 2",
+      "starAr": "",
+      "headlineAr": "",
+      "storyAr": "",
+      "winImage": "assets/img/news/moo-item-mxvmhhbo-win-mxvmhhbo.jpg",
+      "cover": "assets/img/news/moo-item-mxvmhhbo-cover-mxvmhhbo.jpg",
       "coverCreditUrl": ""
     }
   ]
