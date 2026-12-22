@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T09:07:26.604Z",
+  "updatedAt": "2026-12-22T14:45:27.105Z",
   "championships": [
     {
       "id": "looking-for-emadeldin-to-join-us-mwsj98qd",
@@ -108,6 +108,17 @@
       "detailsAr": "",
       "createdAt": "2026-12-19T21:24:33.722Z",
       "winnerId": "moo-item-mxvmhhbo"
+    },
+    {
+      "id": "no-limits-mxytfv8r",
+      "name": "no limits",
+      "nameAr": "لا حدود",
+      "startsAt": "2026-12-22T21:30:00.000Z",
+      "remindBefore": 30,
+      "maxPlayers": null,
+      "details": "",
+      "detailsAr": "",
+      "createdAt": "2026-12-22T14:45:27.544Z"
     }
   ]
 }
