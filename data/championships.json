@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T21:23:39.425Z",
+  "updatedAt": "2026-12-25T21:24:26.960Z",
   "championships": [
     {
       "id": "looking-for-emadeldin-to-join-us-mwsj98qd",
@@ -131,6 +131,17 @@
       "details": "",
       "detailsAr": "",
       "createdAt": "2026-12-25T21:23:39.893Z"
+    },
+    {
+      "id": "omar-s-getting-closer-my3i0jce",
+      "name": "Omar's getting closer",
+      "nameAr": "عمر يقترب",
+      "startsAt": "2026-12-25T23:00:00.000Z",
+      "remindBefore": 30,
+      "maxPlayers": null,
+      "details": "",
+      "detailsAr": "",
+      "createdAt": "2026-12-25T21:24:27.439Z"
     }
   ]
 }
