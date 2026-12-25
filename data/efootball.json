@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T23:13:53.378Z",
+  "updatedAt": "2026-12-25T23:16:10.291Z",
   "winners": [
     {
       "id": "lord-kashiwa-reysol",
@@ -285,6 +285,29 @@
       "headlineAr": "",
       "storyAr": "",
       "winImage": "",
+      "cover": "",
+      "coverCreditUrl": ""
+    },
+    {
+      "id": "lord-italy-my3m07oj",
+      "championshipId": "omar-s-getting-closer-my3i0jce",
+      "player": "Lord",
+      "team": "ITALY",
+      "event": "Omar's getting closer",
+      "date": "2026-12-26",
+      "runnerUp": "Legend Master",
+      "score": "3-2",
+      "star": "Luis Suarez",
+      "competitors": "all",
+      "headline": "",
+      "story": "",
+      "coverCredit": "",
+      "teamAr": "",
+      "eventAr": "عمر يقترب",
+      "starAr": "",
+      "headlineAr": "",
+      "storyAr": "",
+      "winImage": "assets/img/news/lord-italy-my3m07oj-win-my3m07oj.jpg",
       "cover": "",
       "coverCreditUrl": ""
     }

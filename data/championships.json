@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T23:13:53.378Z",
+  "updatedAt": "2026-12-25T23:16:10.291Z",
   "championships": [
     {
       "id": "looking-for-emadeldin-to-join-us-mwsj98qd",
@@ -142,7 +142,8 @@
       "maxPlayers": null,
       "details": "",
       "detailsAr": "",
-      "createdAt": "2026-12-25T21:24:27.439Z"
+      "createdAt": "2026-12-25T21:24:27.439Z",
+      "winnerId": "lord-italy-my3m07oj"
     }
   ]
 }
