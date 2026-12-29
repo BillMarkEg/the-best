@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T23:16:10.291Z",
+  "updatedAt": "2026-12-29T19:10:45.384Z",
   "championships": [
     {
       "id": "looking-for-emadeldin-to-join-us-mwsj98qd",
@@ -144,6 +144,17 @@
       "detailsAr": "",
       "createdAt": "2026-12-25T21:24:27.439Z",
       "winnerId": "lord-italy-my3m07oj"
+    },
+    {
+      "id": "back2back-my9300kh",
+      "name": "back2back",
+      "nameAr": "back2back",
+      "startsAt": "2026-12-29T20:00:00.000Z",
+      "remindBefore": 30,
+      "maxPlayers": null,
+      "details": "",
+      "detailsAr": "",
+      "createdAt": "2026-12-29T19:10:45.845Z"
     }
   ]
 }
