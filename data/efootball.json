@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T21:13:52.006Z",
+  "updatedAt": "2026-12-29T22:32:14.694Z",
   "winners": [
     {
       "id": "lord-kashiwa-reysol",
@@ -322,6 +322,29 @@
       "score": "3-2",
       "star": "Luis Suarez",
       "competitors": "all",
+      "headline": "",
+      "story": "",
+      "coverCredit": "",
+      "teamAr": "",
+      "eventAr": "back2back",
+      "starAr": "",
+      "headlineAr": "",
+      "storyAr": "",
+      "winImage": "",
+      "cover": "",
+      "coverCreditUrl": ""
+    },
+    {
+      "id": "legend-master-kitchee-sc-my9a74pf",
+      "championshipId": "back2back-my9a5cuh",
+      "player": "Legend Master",
+      "team": "Kitchee SC",
+      "event": "back2back",
+      "date": "2026-12-30",
+      "runnerUp": "Com",
+      "score": "3-2",
+      "star": "van der sar",
+      "competitors": "",
       "headline": "",
       "story": "",
       "coverCredit": "",
