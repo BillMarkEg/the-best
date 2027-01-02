@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T22:32:14.694Z",
+  "updatedAt": "2027-01-02T08:41:24.832Z",
   "championships": [
     {
       "id": "looking-for-emadeldin-to-join-us-mwsj98qd",
@@ -168,6 +168,17 @@
       "detailsAr": "",
       "createdAt": "2026-12-29T22:30:52.331Z",
       "winnerId": "legend-master-kitchee-sc-my9a74pf"
+    },
+    {
+      "id": "2027-first-tournment-mye6a2xx",
+      "name": "2027 First Tournment",
+      "nameAr": "أول بطولة 2027",
+      "startsAt": "2027-01-02T19:00:00.000Z",
+      "remindBefore": 30,
+      "maxPlayers": null,
+      "details": "",
+      "detailsAr": "",
+      "createdAt": "2027-01-02T08:41:25.293Z"
     }
   ]
 }
