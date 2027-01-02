@@ -23,8 +23,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,700;1,800&family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
   <!-- The ?v= tags make browsers fetch new code after each update; run tools/bump_version.py when code changes. -->
-  <link rel="stylesheet" href="assets/css/style.css?v=20261123002647">
-  <script type="module" src="assets/js/app.js?v=20261123002647"></script>
+  <link rel="stylesheet" href="assets/css/style.css?v=20270102085622">
+  <script type="module" src="assets/js/app.js?v=20270102085622"></script>
 </head>
 <body>
   <!-- Icon sprite -->
@@ -81,8 +81,16 @@
   <div class="next-banner" id="nextBanner" hidden></div>
 
   <main id="main">
-    <!-- 1. Latest champion -->
-    <section class="hero" id="top" aria-labelledby="heroName">
+    <!-- 1. eFootball title race: each player's number of titles -->
+    <section class="race-strip" id="raceStrip" aria-labelledby="raceTitle">
+      <div class="container race-inner">
+        <h2 id="raceTitle" data-i18n="raceTitle">eFootball title race</h2>
+        <ol class="race" id="raceList"></ol>
+      </div>
+    </section>
+
+    <!-- 2. Latest champion -->
+    <section class="hero" aria-labelledby="heroName">
       <div class="hero-media" id="heroMedia"></div>
       <div class="hero-shade" aria-hidden="true"></div>
       <div class="container hero-inner">
@@ -98,7 +106,7 @@
       <p class="hero-credit" id="heroCredit"></p>
     </section>
 
-    <!-- 2. Upcoming championships (hidden until one is announced) -->
+    <!-- 3. Upcoming championships (hidden until one is announced) -->
     <section class="section ann-section" id="announcements" aria-labelledby="annTitle" hidden>
       <div class="container">
         <header class="section-head">
@@ -111,32 +119,24 @@
       </div>
     </section>
 
-    <!-- 3. eFootball champions -->
+    <!-- 4. The last 10 eFootball champions -->
     <section class="section" id="champions" aria-labelledby="champTitle">
       <div class="container">
         <header class="section-head">
           <p class="kicker" data-i18n="champKicker">eFootball era</p>
           <h2 id="champTitle" data-i18n="champTitle">Champions</h2>
-          <p class="lede" data-i18n="champLede">Every title since we switched from PES to eFootball. The full PES history is further down.</p>
+          <p class="lede" data-i18n-html="champLede">The last 10 championships. The full list is in <a href="#history">All-time winners</a>.</p>
         </header>
-        <div class="champ-grid">
-          <div class="card table-card">
-            <div class="table-scroll">
-              <table class="table" id="champTable">
-                <thead><tr><th class="num">#</th><th data-i18n="thChampion">Champion</th><th data-i18n="thTeam">Team</th><th data-i18n="thTournament">Tournament</th><th data-i18n="thDate">Date</th><th data-i18n="thStar">Star player</th></tr></thead>
-                <tbody></tbody>
-              </table>
-            </div>
-          </div>
-          <aside class="card race-card" aria-labelledby="raceTitle">
-            <h3 id="raceTitle" data-i18n="raceTitle">eFootball title race</h3>
-            <ol class="race" id="raceList"></ol>
-          </aside>
+        <div class="card table-card">
+          <table class="table" id="champTable">
+            <thead><tr><th data-i18n="thChampion">Champion</th><th data-i18n="thTeam">Team</th><th data-i18n="thStar">Best player</th></tr></thead>
+            <tbody></tbody>
+          </table>
         </div>
       </div>
     </section>
 
-    <!-- 4. News -->
+    <!-- 5. The last 3 news stories -->
     <section class="section" id="news" aria-labelledby="newsTitle">
       <div class="container">
         <header class="section-head">
@@ -147,7 +147,7 @@
       </div>
     </section>
 
-    <!-- 5. Stats -->
+    <!-- 6. Stats -->
     <section class="section" id="stats" aria-labelledby="statsTitle">
       <div class="container">
         <header class="section-head">
@@ -166,23 +166,11 @@
             <p class="card-sub" data-i18n="clubsSub">The teams each player won the most with</p>
             <div class="clubs" id="clubsList"></div>
           </article>
-          <article class="card chart-card span-2" aria-labelledby="seasonsTitle">
-            <div class="card-head">
-              <div>
-                <h3 id="seasonsTitle" data-i18n="seasonsTitle">Who won each tournament</h3>
-                <p class="card-sub" data-i18n="seasonsSub">Share of titles per tournament, newest first</p>
-              </div>
-              <button class="btn btn-ghost btn-sm" type="button" id="seasonsView" aria-pressed="false">Show as table</button>
-            </div>
-            <ul class="legend" id="seasonsLegend" aria-label="Players" data-i18n-attr="aria-label:legendPlayers"></ul>
-            <div id="seasonsChart"></div>
-            <button class="btn btn-ghost btn-sm more-btn" type="button" id="seasonsMore"></button>
-          </article>
         </div>
       </div>
     </section>
 
-    <!-- 6. All-time history -->
+    <!-- 7. All-time history -->
     <section class="section" id="history" aria-labelledby="historyTitle">
       <div class="container">
         <header class="section-head">

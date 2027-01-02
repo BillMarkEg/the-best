@@ -1,11 +1,12 @@
 /* Shared by the public site (app.js, announce.js) and the admin dashboard (admin.js).
    Keep the ?v= tags identical in every file (tools/bump_version.py does it), so all pages
    load one copy of each module. */
-import { t, isArabic, fmtNum } from "./i18n.js?v=20261123002647";
+import { t, isArabic, fmtNum } from "./i18n.js?v=20270102085622";
 
 export const DATA_PES = "data/pes_history.json";
 export const DATA_EF = "data/efootball.json";
 export const DATA_CHAMPS = "data/championships.json";
+export const DATA_NEWS = "data/news.json";
 export const DATA_CONFIG = "data/config.json";
 const DATA_NAMES_AR = "data/names_ar.json";
 const LS_PENDING = "thebest.pending";
@@ -18,11 +19,10 @@ export const store = {
 };
 
 /* Player identity colours: one fixed colour per player, never re-assigned by rank
-   or filters. Only three hues: in the stacked tournament bars any two players can
-   end up side by side, and only the first three categorical slots stay
-   distinguishable for colour-blind readers in every pairing (checked against the
-   #0f1626 card surface). Everyone else (Lava, Com, new players) shares the
-   neutral "Others" grey and is identified by name, initials and tooltips. */
+   or filters. Only three hues, the ones that stay distinguishable for colour-blind
+   readers in every pairing (checked against the #0f1626 card surface). Everyone
+   else (Lava, Com, new players) shares a neutral grey and is identified by name
+   and initials. */
 export const PALETTE = ["#3987e5", "#d95926", "#199e70"];
 export const FIXED_SLOTS = { "Legend Master": 0, Lord: 1, Moo: 2 };
 export const NEUTRAL = "#646e83";
@@ -102,6 +102,10 @@ export function normalizeChamps(data) {
     ? data.championships.filter((c) => c && c.id && c.name && !Number.isNaN(Date.parse(c.startsAt)))
     : [];
   return { updatedAt: data?.updatedAt || "", championships: list };
+}
+export function normalizeNews(data) {
+  const list = Array.isArray(data?.news) ? data.news.filter((n) => n && n.date && (n.headline || n.headlineAr)) : [];
+  return list.map((n) => ({ ...n, players: Array.isArray(n.players) ? n.players : [] }));
 }
 export function normalizeConfig(data) {
   return { updatedAt: data?.updatedAt || "", signupApi: String(data?.signupApi || "").trim() };

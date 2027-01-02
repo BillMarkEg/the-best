@@ -39,28 +39,22 @@ const EN = {
   winAlt: "{player} winning with {team}",
   photo: "Photo:",
   finalChip: ({ score, runnerUp }) => `Final ${[score, runnerUp && `v ${runnerUp}`].filter(Boolean).join(" ")}`,
-  starChip: "Star player: {star}",
+  starChip: "Best player: {star}",
 
   // Champions
   champKicker: "eFootball era",
   champTitle: "Champions",
-  champLede: "Every title since we switched from PES to eFootball. The full PES history is further down.",
+  champLede: 'The last 10 championships. The full list is in <a href="#history">All-time winners</a>.',
   thChampion: "Champion",
   thTeam: "Team",
   thTournament: "Tournament",
-  thDate: "Date",
-  thStar: "Star player",
+  thStar: "Best player",
   thActions: "Actions",
   thPlayers: "Players",
   thGame: "Game",
-  thTitles: "Titles",
   latestTag: "(latest)",
   champEmpty: "No eFootball champion yet.",
   raceTitle: "eFootball title race",
-  raceAllTime: "{titles} all-time",
-  raceCountAria: "{titles} in eFootball",
-  raceNone: "No titles yet.",
-  raceLevel: ({ names, titles }) => `Level at the top: ${names} have ${titles} each.`,
   editAria: "Edit {who}",
   deleteAria: "Delete {who}",
 
@@ -93,16 +87,6 @@ const EN = {
   titlesTip: ({ player, titles, pct, ef }) => `${player}: ${titles}, ${pct}% of all tournaments${ef ? ` (${ef} in eFootball)` : ""}`,
   clubsTitle: "Favourite clubs",
   clubsSub: "The teams each player won the most with",
-  seasonsTitle: "Who won each tournament",
-  seasonsSub: "Share of titles per tournament, newest first",
-  showTable: "Show as table",
-  showChart: "Show as chart",
-  showAllSeasons: "Show all {n} tournaments",
-  showFewer: "Show fewer",
-  legendPlayers: "Players",
-  others: "Others",
-  othersList: "Others ({names})",
-  segTip: "{label}: {n} of {total} ({pct}%)",
 
   // History
   historyKicker: "PES 2012 → today",
@@ -137,7 +121,7 @@ const EN = {
   lDate: "Date",
   lRunnerUp: "Runner-up",
   lScore: "Final score",
-  lStar: "Star player",
+  lStar: "Best player",
   lComp: "Players in the tournament",
   lHeadline: "Headline",
   lHeadlineHint: "(optional, written for you if empty)",
@@ -161,7 +145,7 @@ const EN = {
   arSectionHint: "(optional, shown when the site is in Arabic)",
   lTeamAr: "Team in Arabic",
   lEventAr: "Tournament in Arabic",
-  lStarAr: "Star player in Arabic",
+  lStarAr: "Best player in Arabic",
   lHeadlineAr: "Headline in Arabic",
   lStoryAr: "Story in Arabic",
   imgHint: "Images are resized on your device before upload, which also strips location data from phone photos.",
@@ -419,27 +403,21 @@ const AR = {
   winAlt: "{player} يتوّج مع {team}",
   photo: "الصورة:",
   finalChip: ({ score, runnerUp }) => `النهائي ${[score, runnerUp && `أمام ${runnerUp}`].filter(Boolean).join(" ")}`,
-  starChip: "النجم: {star}",
+  starChip: "أفضل لاعب: {star}",
 
   champKicker: "عصر eFootball",
   champTitle: "الأبطال",
-  champLede: "كل الألقاب منذ انتقالنا من PES إلى eFootball. سجل PES الكامل في الأسفل.",
+  champLede: 'آخر 10 بطولات. القائمة الكاملة في <a href="#history">كل الأبطال عبر التاريخ</a>.',
   thChampion: "البطل",
   thTeam: "الفريق",
   thTournament: "البطولة",
-  thDate: "التاريخ",
-  thStar: "النجم",
+  thStar: "أفضل لاعب",
   thActions: "إجراءات",
   thPlayers: "المشاركون",
   thGame: "اللعبة",
-  thTitles: "الألقاب",
   latestTag: "(الأحدث)",
   champEmpty: "لا يوجد بطل في eFootball بعد.",
   raceTitle: "سباق ألقاب eFootball",
-  raceAllTime: "{titles} في المجموع",
-  raceCountAria: "{titles} في eFootball",
-  raceNone: "لا ألقاب بعد.",
-  raceLevel: ({ names, titles, count }) => `تعادل في الصدارة: ${names}، ${count === 2 ? "لكلٍّ منهما" : "لكلٍّ منهم"} ${titles}.`,
   editAria: "تعديل {who}",
   deleteAria: "حذف {who}",
 
@@ -458,7 +436,7 @@ const AR = {
   statsKicker: "كل الأوقات · PES + eFootball",
   statsTitle: "الإحصائيات",
   kTournaments: "البطولات",
-  kTournamentsSub: "{pes} PES · {ef} eFootball",
+  kTournamentsSub: "\u2068{pes} PES\u2069 · \u2068{ef} eFootball\u2069",
   kMostTitles: "الأكثر تتويجًا",
   kStreak: "أطول سلسلة انتصارات",
   kHaul: "أكثر ألقاب في بطولة واحدة",
@@ -471,16 +449,6 @@ const AR = {
   titlesTip: ({ player, titles, pct, ef }) => `${player}: ${titles}، ${pct}% من كل البطولات${ef ? ` (منها ${ef} في eFootball)` : ""}`,
   clubsTitle: "الأندية المفضلة",
   clubsSub: "الفرق التي حقق بها كل لاعب أكثر ألقابه",
-  seasonsTitle: "من فاز بكل بطولة",
-  seasonsSub: "توزيع الألقاب في كل بطولة، الأحدث أولًا",
-  showTable: "عرض كجدول",
-  showChart: "عرض كرسم بياني",
-  showAllSeasons: "عرض كل البطولات ({n})",
-  showFewer: "عرض أقل",
-  legendPlayers: "اللاعبون",
-  others: "آخرون",
-  othersList: "آخرون ({names})",
-  segTip: "{label}: {n} من {total} ({pct}%)",
 
   historyKicker: "من PES 2012 حتى اليوم",
   historyTitle: "كل الأبطال عبر التاريخ",
@@ -512,7 +480,7 @@ const AR = {
   lDate: "التاريخ",
   lRunnerUp: "الوصيف",
   lScore: "نتيجة النهائي",
-  lStar: "النجم",
+  lStar: "أفضل لاعب",
   lComp: "المشاركون في البطولة",
   lHeadline: "العنوان",
   lHeadlineHint: "(اختياري، يُكتب تلقائيًا إن تُرك فارغًا)",
@@ -536,7 +504,7 @@ const AR = {
   arSectionHint: "(اختياري، تظهر عند عرض الموقع بالعربية)",
   lTeamAr: "اسم الفريق بالعربية",
   lEventAr: "اسم البطولة بالعربية",
-  lStarAr: "النجم بالعربية",
+  lStarAr: "أفضل لاعب بالعربية",
   lHeadlineAr: "العنوان بالعربية",
   lStoryAr: "القصة بالعربية",
   imgHint: "تُصغَّر الصور على جهازك قبل رفعها، وهذا يحذف أيضًا بيانات الموقع الجغرافي من صور الهاتف.",
@@ -834,14 +802,6 @@ export function fmtRelative(ms) {
   const hours = Math.round(ms / 3600000);
   if (Math.abs(hours) < 36) return rtf.format(hours, "hour");
   return rtf.format(Math.round(ms / 86400000), "day");
-}
-
-export function listJoin(items) {
-  try {
-    return new Intl.ListFormat(lang, { style: "long", type: "conjunction" }).format(items);
-  } catch {
-    return items.join(lang === "ar" ? " و" : " and ");
-  }
 }
 
 /** Keep a name's own direction inside a sentence of the other script (Unicode first-strong isolate). */

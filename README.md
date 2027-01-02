@@ -1,6 +1,6 @@
 # The Best · eFootball champions
 
-A small static website for our tournaments: the latest champion first, upcoming championships with sign-up and reminders, the eFootball roll of honour, news with win photos, all-time stats, and every title since PES 2012. It runs on GitHub Pages and needs no build step.
+A small static website for our tournaments: the eFootball title race and the latest champion first, upcoming championships with sign-up and reminders, the last 10 champions, the last 3 news stories, all-time stats, and every title since PES 2012. It runs on GitHub Pages and needs no build step.
 
 ## What's where
 
@@ -10,6 +10,7 @@ A small static website for our tournaments: the latest champion first, upcoming 
 | `admin.html` | The admin dashboard: championships, winners and sign-ups. It only works with your GitHub token. |
 | `data/championships.json` | Announced championships, edited from the dashboard |
 | `data/efootball.json` | eFootball-era winners, edited from the dashboard |
+| `data/news.json` | News that isn't a win, such as a new player joining (edited by hand) |
 | `data/config.json` | The address of the sign-up service, set from the dashboard |
 | `data/pes_history.json` | PES-era winners, generated from the `tournments` sheet |
 | `data/names_ar.json` | Arabic names for teams, tournaments and (optionally) players |
@@ -42,7 +43,7 @@ Open **https://billmarkeg.github.io/the-best/admin.html**. It isn't linked from 
 Then:
 
 - **New championship**: name (and an Arabic name), date, start time, when to remind players (15, 20 or 30 minutes before), and optionally the maximum number of players and the details. Press **Announce**. About a minute later it's on the site with a countdown and a **Sign up** button.
-- **Record winner**: after the final, press **Record winner** on the championship. The winner form is already filled in with the championship's name and date (and the number of players who signed up); add the champion, team, score, star player and photos, then **Publish**. The championship moves to *Finished*, and the winner goes to the top of the site and first in the news.
+- **Record winner**: after the final, press **Record winner** on the championship. The winner form is already filled in with the championship's name and date (and the number of players who signed up); add the champion, team, score, best player and photos, then **Publish**. The championship moves to *Finished*, and the winner goes to the top of the site and first in the news.
 - **Already played?** Create the championship with its real date: the winner form opens straight away, and the winner is placed in the list by date.
 - **Edit**, **Call off**, **Restore**, **Delete**: changing the time or calling a championship off also tells the players who signed up (see below).
 - **Winners**: edit or delete any eFootball winner. Deleting a championship's winner puts the championship back to *Needs a winner*.
@@ -70,6 +71,24 @@ Players sign up on the site with their name and an email address or a WhatsApp n
 The settings at the top of the script cover the time zone used in emails (Cairo), the language of the emails you get, whether you're emailed on every sign-up, and the country code for numbers typed without one (20, Egypt).
 If you change the script later, publish the new code with **Deploy → Manage deployments → Edit → Version: New version → Deploy**; the URL stays the same.
 
+## News
+
+The news section shows the last 3 stories, newest first. Every recorded winner becomes a story on its own.
+For anything else, add an entry to the `news` list in `data/news.json`, then commit and push:
+
+```json
+{
+  "id": "zico-joins-lm-moo",
+  "date": "2027-01-02",
+  "tag": "New player", "tagAr": "لاعب جديد",
+  "headline": "Zico joins LM and Moo", "headlineAr": "Zico ينضم إلى LM و Moo",
+  "story": "Welcome, Zico!", "storyAr": "أهلًا بك يا Zico!",
+  "players": ["Legend Master", "Moo", "Zico"]
+}
+```
+
+Only `date` and a headline are required. The card pictures the `players`. On the same day, a win comes before other news.
+
 ## Arabic
 
 - The **العربية** button in the header switches the whole site to Arabic, right to left. Each visitor's choice is remembered.
@@ -77,7 +96,7 @@ If you change the script later, publish the new code with **Deploy → Manage de
 - Team and tournament names come from `data/names_ar.json`. Add or fix names there; anything not listed is shown as written.
   Player nicknames stay as written unless you add them under `"players"`.
 - Championships have an optional Arabic name and Arabic details. Players who sign up from the Arabic site get their emails and WhatsApp messages in Arabic.
-- When recording a winner, the optional **Arabic version** section takes the Arabic team, tournament and star names plus an Arabic headline and story.
+- When recording a winner, the optional **Arabic version** section takes the Arabic team, tournament and best player names plus an Arabic headline and story.
   Leave it empty and the Arabic headline and story are written for you.
 
 ## Keep the Excel file up to date

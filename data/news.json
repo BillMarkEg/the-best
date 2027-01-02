@@ -1,0 +1,16 @@
+{
+  "updatedAt": "2027-01-02T09:00:00.000Z",
+  "news": [
+    {
+      "id": "zico-joins-lm-moo",
+      "date": "2027-01-02",
+      "tag": "New player",
+      "tagAr": "لاعب جديد",
+      "headline": "Zico joins LM and Moo",
+      "headlineAr": "Zico ينضم إلى LM و\u00a0Moo",
+      "story": "Welcome, Zico!",
+      "storyAr": "أهلًا بك يا Zico!",
+      "players": ["Legend Master", "Moo", "Zico"]
+    }
+  ]
+}
