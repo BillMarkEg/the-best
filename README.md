@@ -1,6 +1,6 @@
 # The Best · eFootball champions
 
-A small static website for our tournaments: the eFootball title race and the latest champion first, upcoming championships with sign-up and reminders, the last 10 champions, the last 3 news stories, all-time stats, and every title since PES 2012. It runs on GitHub Pages and needs no build step.
+A small static website for our tournaments: the latest champion and the eFootball title race first, upcoming championships with sign-up and reminders, the last 10 champions, the last 3 news stories, all-time stats, and every title since PES 2012. It runs on GitHub Pages and needs no build step.
 
 ## What's where
 

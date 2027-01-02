@@ -1,11 +1,11 @@
 /* The winner form on the admin dashboard: record a championship's winner, or edit / delete a winner.
    One commit per change: the images, data/efootball.json and (when linked) data/championships.json. */
-import { t, fmtDateTime } from "./i18n.js?v=20270102090556";
+import { t, fmtDateTime } from "./i18n.js?v=20270102090815";
 import {
   $, slug, readGithubConfig, registerLocalImage, toast, confirmBox, showPlayer, showTeam, champName, store,
   DATA_EF, DATA_CHAMPS,
-} from "./core.js?v=20270102090556";
-import { commitData, compressImage } from "./github.js?v=20270102090556";
+} from "./core.js?v=20270102090815";
+import { commitData, compressImage } from "./github.js?v=20270102090815";
 
 const IMG_DIR = "assets/img/news";
 const FIELDS = ["player", "team", "event", "date", "runnerUp", "score", "star", "competitors", "headline", "story", "coverCredit"];

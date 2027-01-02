@@ -9,14 +9,14 @@
 
 // Keep the ?v= tags identical in every file (tools/bump_version.py does it),
 // so every page loads the same version of each module.
-import { t, tp, isArabic, setLang, applyStatic, fmtDate, iso } from "./i18n.js?v=20270102090556";
+import { t, tp, isArabic, setLang, applyStatic, fmtDate, iso } from "./i18n.js?v=20270102090815";
 import {
   store, $, esc, bdi, icon, fmt, pct, safeUrl, teamName, arName, eventName, showPlayer, showTeam, showEvent, showStar, prettyComp,
   avatar, colorOf, img, assignColors, getJSON, getOptionalJSON, loadArabicNames,
   normalizeEf, normalizeChamps, normalizeNews, normalizeConfig, DATA_PES, DATA_EF, DATA_CHAMPS, DATA_NEWS, DATA_CONFIG,
   newerPending, hasPending, watchPending, toast, initImageFallback,
-} from "./core.js?v=20270102090556";
-import { initAnnouncements, renderAnnouncements } from "./announce.js?v=20270102090556";
+} from "./core.js?v=20270102090815";
+import { initAnnouncements, renderAnnouncements } from "./announce.js?v=20270102090815";
 
 const CHAMPIONS_SHOWN = 10; // also in the champLede text (i18n.js); every title is in the all-time history
 const NEWS_SHOWN = 3;
@@ -95,10 +95,10 @@ function computeStats(all) {
 }
 
 /* ---------------- rendering ---------------- */
-/** The first thing on the page: a bar per player for the number of eFootball titles. */
+/** A bar per player for the number of eFootball titles, under the latest champion. */
 function renderRace() {
   const race = state.stats.efTitles;
-  $("#raceTop").hidden = !race.length;
+  $("#race").hidden = !race.length;
   $("#raceList").innerHTML = race.map(([p, c]) => `
     <li>
       ${avatar(p, "lg")}
@@ -339,8 +339,8 @@ function fillPlayerList() {
 
 export function renderAll() {
   if (!state.stats) return;
-  renderRace();
   renderHero();
+  renderRace();
   renderAnnouncements();
   renderChampions();
   renderNews();
